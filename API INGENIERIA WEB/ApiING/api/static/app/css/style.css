@@ -1,0 +1,113 @@
+body{
+    background-color: rgba(0, 0, 0, 0.555);
+}
+.title{
+    padding: 10px 10px 10px 10px;
+    font-size: 100px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.contenedor-buscar{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; 
+    margin-top: 20px;
+}
+.contenedor-buscar input{
+    width: 50%;
+}
+
+
+
+.blur{
+        filter: blur(6px) brightness(0.7);
+
+}
+#contenedor{
+    transition: filter 0.3s ease;
+    padding-top: 50px;
+    border: 1px ;
+    margin: auto;
+    border-radius: 5px;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    padding-bottom:15px ;
+}
+  
+.card {
+    margin :auto;
+    width: 250px;
+
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* contenedor de la imagen */
+.card img {
+    width: 100%;
+    
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* zoom SOLO a la imagen */
+.card:hover img {
+    transform: scale(1.2);
+    filter: blur(3px) brightness(0.7);
+}
+
+/* efecto al presionar */
+.card:active {
+    transform: scale(1.03);
+}
+
+.paginacion{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    gap:5px;
+
+}
+
+.paginacion button{
+
+    border-radius: 10px;
+    border-style: none;
+}
+
+.paginacion .anterior{
+    border: solid 1px #0d6efd;
+
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #ddd;
+    border-top: 6px solid #4CAF50;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 40px auto;
+    display: none; /* oculto por defecto */
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
