@@ -4,60 +4,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=pip , initial-scale=1.0">
+
+    <!-- CDN de bootstrap-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- Linkl de css de bootstrap-->
     <link rel="stylesheet" href=" {% static 'app/css/style.css' %} ">
     <title>RICK AND MORTY</title>
 </head>
 <body>
-    
+
+    <!-- Titulo -->
     <h1 class="title">RICK AND MORTY</h1>
 
+    <!-- Buscador -->
     <div class="contenedor-buscar">
         <input type="text" id="buscar" class="buscar form-control" placeholder="Buscar personaje">
         <button class="button btn btn-primary" onclick="buscar()">Buscar</button>
 
     </div>
+
+    <!-- Spínner de carga-->
     <div id="spinner" class="spinner"></div>
 
+    <!-- Contenedor de cards -->
     <div id="contenedor">
-    
        
-  </div>
-  <div class="modal fade" id="modalPersonaje" tabindex="-1">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content">
+    </div>
 
-      <div class="modal-header">
-        <h5 class="modal-title" id="modalNombre"></h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-      </div>
+    <!-- Modal de Informacion individual de los personajes -->
+    <div class="modal fade" id="modalPersonaje" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
 
-      <div class="modal-body d-flex gap-4">
-        
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalNombre"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
 
-        <img id="modalImagen" class="img-fluid rounded" width="250">
+            <div class="modal-body d-flex gap-4">
+                
 
-        <div>
-          <p><strong>Status:</strong> <span id="modalStatus"></span></p>
-          <p><strong>Species:</strong> <span id="modalSpecies"></span></p>
-          <p><strong>Gender:</strong> <span id="modalGender"></span></p>
-          <p><strong>Origin:</strong> <span id="modalOrigin"></span></p>
-          <p><strong>Location:</strong> <span id="modalLocation"></span></p>
-          <p><strong>Episodes:</strong> <span id="modalEpisodes"></span></p>
+                <img id="modalImagen" class="img-fluid rounded" width="250">
+
+                <div>
+                <p><strong>Status:</strong> <span id="modalStatus"></span></p>
+                <p><strong>Species:</strong> <span id="modalSpecies"></span></p>
+                <p><strong>Gender:</strong> <span id="modalGender"></span></p>
+                <p><strong>Origin:</strong> <span id="modalOrigin"></span></p>
+                <p><strong>Location:</strong> <span id="modalLocation"></span></p>
+                <p><strong>Episodes:</strong> <span id="modalEpisodes"></span></p>
+                </div>
+            </div>
+
+            </div>
         </div>
-      </div>
-
     </div>
-  </div>
-</div>
 
-</div>
-    </div>
+
+    <!-- link de Paginacion-->
     <div class="paginacion">
         <button class="btn btn-secondary anterior" onclick="anterior()">⬅ Anterior</button>
         <button class="btn btn-primary " onclick="siguiente()">Siguiente ➡</button>
     </div>
 
+    <!-- Links de javascrip de back y de bootstrap-->
     <script src=" {% static 'app/js/main.js' %} "></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
