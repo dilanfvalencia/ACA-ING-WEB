@@ -15,6 +15,7 @@
             .then(data => {
                 contenedor.innerHTML = "";
                 spinner.style.display = "none";
+                
                 //for each que toma todos llesultados y por cada resultado crea una card que va en el Contenedor inicial
                 data.results.slice(0,12).forEach(p => {
 
